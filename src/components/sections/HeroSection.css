@@ -1,0 +1,393 @@
+/* =====================
+   Hero Section Styles — Figma Spec
+   Banner image: 892 × 344 px
+   Full section: sidebar (≈220px) + divider + banner
+   ===================== */
+
+.hero-section {
+  background-color: #ffffff;
+  padding: 24px 0 40px;
+}
+
+/* Outer flex row: sidebar + banner */
+.hero-outer {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+}
+
+/* ── Sidebar ── */
+.sidebar-nav {
+  flex-direction: column;
+  width: 217px;
+  flex-shrink: 0;
+  padding-top: 4px;
+  position: relative;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
+}
+
+.sidebar-cat-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.18s;
+  border-bottom: none;
+}
+
+.sidebar-cat-link:hover {
+  color: #DB4444;
+}
+
+.sidebar-arrow {
+  color: #888;
+  flex-shrink: 0;
+}
+
+/* Vertical divider between sidebar and banner */
+.sidebar-divider {
+  position: absolute;
+  right: -16px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: #e8e8e8;
+  height: 100%;
+  min-height: 384px;
+}
+
+/* ── Hero Banner ── */
+.hero-banner-wrap {
+  flex: 1;
+  padding-left: 32px;
+  min-width: 0;
+}
+
+@media (max-width: 767.98px) {
+  .hero-banner-wrap {
+    padding-left: 0;
+  }
+}
+
+.hero-banner {
+  width: 100%;
+  height: 384px;
+  position: relative;
+  border-radius: 0;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+/* Content Column (Left) */
+.hero-banner-content {
+  position: absolute;
+  left: 64px;
+  top: 72px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Brand logo + label */
+.hero-banner-brand {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.hero-apple-logo {
+  width: 40px;
+  height: 49px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.hero-brand-name {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+/* Large Heading title */
+.hero-banner-title {
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(22px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+/* Shop Now Button overlay */
+.hero-shopnow-btn {
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: opacity 0.2s;
+  width: fit-content;
+}
+
+.hero-shopnow-btn:hover {
+  opacity: 0.8;
+  color: #FFFFFF;
+}
+
+.hero-shopnow-arrow {
+  font-size: 18px;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.hero-shopnow-btn:hover .hero-shopnow-arrow {
+  transform: translateX(4px);
+}
+
+/* Right side phone image */
+.hero-phones-img {
+  position: absolute;
+  right: 48px;
+  bottom: 0;
+  width: 375px;
+  height: 330px;
+  object-fit: contain;
+  z-index: 1;
+}
+
+/* ── Slider Dots ── */
+.hero-dots {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 3;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: block;
+}
+
+.dot.active {
+  background: #DB4444;
+  width: 12px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1199.98px) {
+  .hero-outer {
+    padding: 0 24px;
+  }
+
+  .hero-banner {
+    height: 300px;
+  }
+
+  .hero-banner-content {
+    left: 48px;
+    top: 40px;
+    gap: 15px;
+  }
+
+  .hero-banner-title {
+    font-size: 38px;
+    line-height: 48px;
+  }
+
+  .hero-phones-img {
+    width: 270px;
+    height: 237px;
+    right: 32px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .sidebar-nav {
+    width: 180px;
+  }
+
+  .hero-banner {
+    height: 270px;
+  }
+
+  .hero-banner-content {
+    left: 36px;
+    top: 32px;
+    gap: 12px;
+  }
+
+  .hero-banner-title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .hero-phones-img {
+    width: 230px;
+    height: 202px;
+    right: 24px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    padding: 16px 0 32px;
+  }
+
+  .hero-outer {
+    padding: 0 16px;
+  }
+
+  .hero-banner-wrap {
+    padding-left: 0;
+  }
+
+  .hero-banner {
+    height: 320px;
+    max-width: 100%;
+  }
+
+  .hero-banner-content {
+    left: 24px;
+    top: 28px;
+    gap: 14px;
+  }
+
+  .hero-banner-brand {
+    gap: 12px;
+  }
+
+  .hero-apple-logo {
+    width: 24px;
+    height: 30px;
+  }
+
+  .hero-brand-name {
+    font-size: 16px;
+  }
+
+  .hero-banner-title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .hero-shopnow-btn {
+    font-size: 15px;
+  }
+
+  .hero-phones-img {
+    width: 240px;
+    height: 211px;
+    right: 16px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-banner {
+    height: 280px;
+  }
+
+  .hero-banner-content {
+    left: 18px;
+    top: 22px;
+    gap: 10px;
+  }
+
+  .hero-apple-logo {
+    width: 20px;
+    height: 25px;
+  }
+
+  .hero-brand-name {
+    font-size: 14px;
+  }
+
+  .hero-banner-title {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .hero-shopnow-btn {
+    font-size: 13px;
+  }
+
+  .hero-phones-img {
+    width: 200px;
+    height: 176px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .hero-banner {
+    height: 240px;
+  }
+
+  .hero-banner-content {
+    left: 14px;
+    top: 18px;
+    gap: 8px;
+  }
+
+  .hero-apple-logo {
+    width: 18px;
+    height: 22px;
+  }
+
+  .hero-brand-name {
+    font-size: 13px;
+  }
+
+  .hero-banner-title {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .hero-shopnow-btn {
+    font-size: 12px;
+  }
+
+  .hero-phones-img {
+    width: 170px;
+    height: 150px;
+    right: 8px;
+  }
+}

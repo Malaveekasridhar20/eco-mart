@@ -1,0 +1,215 @@
+/* =====================
+   New Arrival Styles
+   ===================== */
+.new-arrival-section {
+  background-color: var(--white);
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive Grid Layout aligning to section content margins */
+.new-arrival-grid {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+}
+
+.arrival-card {
+  position: relative;
+  overflow: hidden;
+  background-color: #0D0D0D;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrival-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.arrival-card:hover .arrival-img {
+  transform: scale(1.03);
+}
+
+/* Specific Sizes based on Flexbox Ratios */
+.arrival-card--large {
+  flex: 1;
+  height: 600px;
+  min-width: 0;
+}
+
+.arrival-right-col {
+  flex: 1;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  min-width: 0;
+}
+
+.arrival-card--wide {
+  width: 100%;
+  height: 284px;
+}
+
+.arrival-bottom-row {
+  width: 100%;
+  height: 284px;
+  display: flex;
+  gap: 30px;
+}
+
+.arrival-card--small {
+  flex: 1;
+  height: 284px;
+  min-width: 0;
+}
+
+/* Info Overlay & Typography */
+.arrival-info {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  right: 24px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #FFFFFF;
+  text-align: left;
+}
+
+.arrival-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.arrival-title--large,
+.arrival-title--wide {
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+}
+
+.arrival-title--small {
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+}
+
+.arrival-desc {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #F5F5F5;
+  margin: 0;
+  max-width: 242px;
+}
+
+.arrival-link {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  width: fit-content;
+  transition: opacity 0.2s;
+}
+
+.arrival-link:hover {
+  opacity: 0.8;
+  color: #FFFFFF;
+}
+
+/* Responsive Styles with strict aspect ratios to prevent image cutting */
+@media (max-width: 1199.98px) {
+  .new-arrival-grid {
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    align-items: center;
+    padding: 0 15px;
+  }
+  
+  .arrival-card--large {
+    width: 100%;
+    max-width: 570px;
+    height: auto;
+    aspect-ratio: 570 / 600;
+  }
+  
+  .arrival-right-col {
+    width: 100%;
+    max-width: 570px;
+    height: auto;
+    gap: 20px;
+  }
+  
+  .arrival-card--wide {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 570 / 284;
+  }
+  
+  .arrival-bottom-row {
+    width: 100%;
+    height: auto;
+    gap: 20px;
+  }
+  
+  .arrival-card--small {
+    flex: 1;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 270 / 284;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .arrival-bottom-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .arrival-card--small {
+    width: 100%;
+    aspect-ratio: 270 / 284;
+  }
+  
+  .arrival-info {
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    gap: 6px;
+  }
+  
+  .arrival-title--large,
+  .arrival-title--wide {
+    font-size: 20px;
+  }
+  
+  .arrival-title--small {
+    font-size: 18px;
+  }
+  
+  .arrival-desc {
+    font-size: 12px;
+    line-height: 18px;
+  }
+  
+  .arrival-link {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,106 @@
+/* =====================
+   TopBar Styles — Figma Spec
+   Max width: 1440px | Height: 48px
+   ===================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.topbar {
+  background-color: #000000;
+  color: #ffffff;
+  height: 48px;
+  display: flex;
+  align-items: center;
+}
+
+.topbar-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 0 40px;
+  height: 100%;
+}
+
+.topbar-message {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  text-align: center;
+  white-space: nowrap;
+  margin: 0;
+}
+
+/* "ShopNow" link */
+.topbar-shopnow {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  margin-left: 6px;
+  transition: opacity 0.2s;
+}
+
+.topbar-shopnow:hover {
+  opacity: 0.8;
+  color: #ffffff;
+}
+
+/* Language selector — right side, slightly inset from edge */
+.topbar-lang-wrap {
+  position: absolute;
+  right: 80px;          /* moved slightly more left than edge */
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.topbar-lang {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: opacity 0.2s;
+}
+
+.topbar-lang:hover {
+  opacity: 0.8;
+}
+
+/* Hide on small screens */
+@media (max-width: 767.98px) {
+  .topbar {
+    height: 40px;
+  }
+
+  .topbar-inner {
+    padding: 0 16px;
+    justify-content: center;
+  }
+
+  .topbar-message {
+    font-size: 11px;
+    line-height: 16px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .topbar-lang-wrap {
+    display: none;
+  }
+}

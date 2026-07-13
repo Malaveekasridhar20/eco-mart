@@ -1,0 +1,275 @@
+/* =====================
+   Footer Styles
+   ===================== */
+.footer {
+  background-color: var(--black);
+  color: var(--white);
+  padding-top: 4rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1.1fr 1fr 1fr 1.4fr;
+  gap: 2rem 3rem;
+  padding-bottom: 3rem;
+}
+
+/* Column */
+.footer-logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 1.25rem;
+  letter-spacing: 0.03em;
+  font-family: var(--font-family);
+}
+
+.footer-col-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 1.25rem;
+  font-family: var(--font-family);
+}
+
+.footer-text {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 1rem;
+  font-family: var(--font-family);
+}
+
+/* Subscribe */
+.subscribe-input-wrap {
+  display: flex;
+  border: 1.5px solid #FFFFFF;
+  border-radius: 4px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 217px;
+  height: 48px;
+}
+
+.subscribe-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--white);
+  font-size: 16px;
+  padding: 0 0 0 16px;
+  font-family: var(--font-family);
+  height: 100%;
+}
+
+.subscribe-input::placeholder {
+  color: rgba(255,255,255,0.45);
+}
+
+.subscribe-btn {
+  background: transparent;
+  border: none;
+  color: var(--white);
+  padding: 0 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+  height: 100%;
+}
+
+.subscribe-btn:hover {
+  color: var(--primary);
+}
+
+/* Address */
+.footer-address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-address p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Nav Links */
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-link {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  transition: color 0.2s;
+  display: block;
+}
+
+.footer-link:hover {
+  color: var(--white);
+}
+
+/* Download App */
+.footer-app-text {
+  font-size: 16px;
+  margin-bottom: 0.75rem;
+}
+
+.footer-app-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* QR Code Image */
+.footer-qr-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+}
+
+/* Store Badge Images */
+.footer-stores-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-store-img {
+  display: block;
+  object-fit: contain;
+  transition: opacity 0.2s;
+}
+
+.footer-store-img:hover {
+  opacity: 0.85;
+}
+
+.footer-store-img--google {
+  width: 106px;
+  height: 32px;
+}
+
+.footer-store-img--apple {
+  width: 106px;
+  height: 36px;
+}
+
+/* Social Icons */
+.social-icon {
+  color: rgba(255,255,255,0.7);
+  transition: color 0.2s, transform 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.social-icon:hover {
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* Copyright */
+.footer-copyright {
+  background-color: #111;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 1.25rem 0;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.5);
+}
+
+/* Responsive */
+@media (max-width: 1199.98px) {
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .footer {
+    padding-top: 2rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 1.5rem;
+  }
+
+  .footer-logo {
+    font-size: 1.4rem;
+  }
+
+  .footer-col-title {
+    font-size: 16px;
+    margin-bottom: 1rem;
+  }
+
+  .footer-text,
+  .footer-address p,
+  .footer-link {
+    font-size: 14px;
+  }
+
+  .subscribe-input-wrap {
+    max-width: 100%;
+  }
+
+  .footer-app-row {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .footer-qr-img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .footer-store-img--google,
+  .footer-store-img--apple {
+    width: 90px;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .footer {
+    padding-top: 2rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-col {
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding-bottom: 1.5rem;
+  }
+
+  .footer-col:last-child {
+    border-bottom: none;
+  }
+
+  .subscribe-input-wrap {
+    max-width: 100%;
+  }
+
+  .footer-app-row {
+    align-items: flex-start;
+  }
+
+  .footer-social {
+    margin-top: 1rem;
+  }
+}

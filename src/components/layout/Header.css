@@ -1,0 +1,276 @@
+/* =====================
+   Header Styles — Figma Spec
+   ===================== */
+.header-main {
+  background-color: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* =====================
+   Logo — Figma Spec:
+   Inter 700, 24px, line-height 24px, letter-spacing 3%
+   width: 116px, height: 24px
+   ===================== */
+.header-logo {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0.03em; /* 3% */
+  color: #000000;
+  text-decoration: none;
+  white-space: nowrap;
+  width: 116px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  transition: opacity 0.2s;
+}
+
+.header-logo:hover {
+  opacity: 0.85;
+  color: #000000;
+}
+
+/* =====================
+   Nav Links
+   ===================== */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-shrink: 0;
+}
+
+.header-nav-link {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #000000;
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+
+.header-nav-link:hover,
+.header-nav-link.active {
+  border-bottom-color: #000000;
+  color: #000000;
+}
+
+/* =====================
+   Search Box — Figma Spec:
+   width: 243px, height: 38px
+   border-radius: 4px
+   padding: 7px 12px 7px 20px
+   background: #F5F5F5
+   gap: 10px
+   ===================== */
+.header-search {
+  width: 340px;
+  height: 38px;
+  border-radius: 4px;
+  background: #F5F5F5;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 7px 0 7px 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #000000;
+  height: 100%;
+  min-width: 0;
+}
+
+.search-input::placeholder {
+  color: #000000;
+  opacity: 0.5;
+  font-size: 12px;
+}
+
+.search-btn {
+  background: none;
+  border: none;
+  padding: 0 12px 0 0;
+  color: #000000;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  flex-shrink: 0;
+  transition: color 0.2s;
+}
+
+.search-btn:hover {
+  color: var(--primary);
+}
+
+/* =====================
+   Right Actions
+   ===================== */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.header-icon-btn {
+  background: none;
+  border: none;
+  color: #000000;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: color 0.2s, transform 0.15s;
+}
+
+.header-icon-btn:hover {
+  color: var(--primary);
+  transform: scale(1.1);
+}
+
+/* Cart Badge */
+.cart-btn {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: #DB4444;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Hamburger */
+.hamburger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #000000;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.hamburger:hover {
+  color: var(--primary);
+}
+
+/* Mobile Search */
+.mobile-search {
+  padding: 8px 40px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.mobile-search .header-search {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Mobile Nav */
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+  border-top: 1px solid #f0f0f0;
+}
+
+.mobile-nav.open {
+  max-height: 280px;
+}
+
+.mobile-nav-link {
+  padding: 12px 40px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+  border-bottom: 1px solid #f5f5f5;
+  transition: color 0.2s, background-color 0.2s;
+  display: block;
+}
+
+.mobile-nav-link:hover {
+  color: var(--primary);
+  background-color: #fafafa;
+}
+
+/* =====================
+   Responsive
+   ===================== */
+@media (max-width: 1199.98px) {
+  .header-container {
+    padding: 0 24px;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .header-nav {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .header-container {
+    padding: 0 16px;
+    height: 64px;
+  }
+
+  .mobile-search {
+    padding: 8px 16px;
+  }
+
+  .mobile-nav-link {
+    padding: 12px 16px;
+  }
+}
